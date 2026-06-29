@@ -1,0 +1,153 @@
+\begin{theindex}
+
+  \item {apply\_text}
+    \subitem {main.c}, \hyperpage{12}
+  \item {apply\_texture}
+    \subitem {sdl2-\/light.c}, \hyperpage{15}
+    \subitem {sdl2-\/light.h}, \hyperpage{19}
+
+  \indexspace
+
+  \item {background}
+    \subitem {resources\_s}, \hyperpage{5}
+
+  \indexspace
+
+  \item {clean\_font}
+    \subitem {main.c}, \hyperpage{13}
+  \item {clean\_sdl}
+    \subitem {sdl2-\/light.c}, \hyperpage{15}
+    \subitem {sdl2-\/light.h}, \hyperpage{20}
+  \item {clean\_texture}
+    \subitem {sdl2-\/light.c}, \hyperpage{15}
+    \subitem {sdl2-\/light.h}, \hyperpage{20}
+  \item {clear\_renderer}
+    \subitem {sdl2-\/light.c}, \hyperpage{16}
+    \subitem {sdl2-\/light.h}, \hyperpage{20}
+
+  \indexspace
+
+  \item {font}
+    \subitem {resources\_s}, \hyperpage{5}
+
+  \indexspace
+
+  \item {gameover}
+    \subitem {world\_s}, \hyperpage{8}
+
+  \indexspace
+
+  \item {h}
+    \subitem {sprite\_s}, \hyperpage{7}
+
+  \indexspace
+
+  \item {init\_sdl}
+    \subitem {sdl2-\/light.c}, \hyperpage{16}
+    \subitem {sdl2-\/light.h}, \hyperpage{20}
+
+  \indexspace
+
+  \item {l\_darrive}
+    \subitem {resources\_s}, \hyperpage{6}
+    \subitem {world\_s}, \hyperpage{8}
+  \item {load\_font}
+    \subitem {main.c}, \hyperpage{13}
+  \item {load\_image}
+    \subitem {sdl2-\/light.c}, \hyperpage{16}
+    \subitem {sdl2-\/light.h}, \hyperpage{21}
+
+  \indexspace
+
+  \item {main.c}, \hyperpage{11}
+    \subitem {apply\_text}, \hyperpage{12}
+    \subitem {clean\_font}, \hyperpage{13}
+    \subitem {load\_font}, \hyperpage{13}
+  \item {meteorite}
+    \subitem {resources\_s}, \hyperpage{6}
+
+  \indexspace
+
+  \item {pause}
+    \subitem {sdl2-\/light.c}, \hyperpage{17}
+    \subitem {sdl2-\/light.h}, \hyperpage{21}
+
+  \indexspace
+
+  \item {resources\_s}, \hyperpage{5}
+    \subitem {background}, \hyperpage{5}
+    \subitem {font}, \hyperpage{5}
+    \subitem {l\_darrive}, \hyperpage{6}
+    \subitem {meteorite}, \hyperpage{6}
+    \subitem {ship}, \hyperpage{6}
+
+  \indexspace
+
+  \item {sdl2-\/light.c}, \hyperpage{13}
+    \subitem {apply\_texture}, \hyperpage{15}
+    \subitem {clean\_sdl}, \hyperpage{15}
+    \subitem {clean\_texture}, \hyperpage{15}
+    \subitem {clear\_renderer}, \hyperpage{16}
+    \subitem {init\_sdl}, \hyperpage{16}
+    \subitem {load\_image}, \hyperpage{16}
+    \subitem {pause}, \hyperpage{17}
+    \subitem {update\_screen}, \hyperpage{17}
+  \item {sdl2-\/light.h}, \hyperpage{17}
+    \subitem {apply\_texture}, \hyperpage{19}
+    \subitem {clean\_sdl}, \hyperpage{20}
+    \subitem {clean\_texture}, \hyperpage{20}
+    \subitem {clear\_renderer}, \hyperpage{20}
+    \subitem {init\_sdl}, \hyperpage{20}
+    \subitem {load\_image}, \hyperpage{21}
+    \subitem {pause}, \hyperpage{21}
+    \subitem {update\_screen}, \hyperpage{22}
+  \item {ship}
+    \subitem {resources\_s}, \hyperpage{6}
+    \subitem {world\_s}, \hyperpage{9}
+  \item {sprite\_s}, \hyperpage{6}
+    \subitem {h}, \hyperpage{7}
+    \subitem {visible}, \hyperpage{7}
+    \subitem {w}, \hyperpage{7}
+    \subitem {x}, \hyperpage{7}
+    \subitem {y}, \hyperpage{7}
+
+  \indexspace
+
+  \item {t\_mur}
+    \subitem {world\_s}, \hyperpage{9}
+
+  \indexspace
+
+  \item {update\_screen}
+    \subitem {sdl2-\/light.c}, \hyperpage{17}
+    \subitem {sdl2-\/light.h}, \hyperpage{22}
+
+  \indexspace
+
+  \item {visible}
+    \subitem {sprite\_s}, \hyperpage{7}
+  \item {vy}
+    \subitem {world\_s}, \hyperpage{9}
+
+  \indexspace
+
+  \item {w}
+    \subitem {sprite\_s}, \hyperpage{7}
+  \item {world\_s}, \hyperpage{8}
+    \subitem {gameover}, \hyperpage{8}
+    \subitem {l\_darrive}, \hyperpage{8}
+    \subitem {ship}, \hyperpage{9}
+    \subitem {t\_mur}, \hyperpage{9}
+    \subitem {vy}, \hyperpage{9}
+
+  \indexspace
+
+  \item {x}
+    \subitem {sprite\_s}, \hyperpage{7}
+
+  \indexspace
+
+  \item {y}
+    \subitem {sprite\_s}, \hyperpage{7}
+
+\end{theindex}

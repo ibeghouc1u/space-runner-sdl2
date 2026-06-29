@@ -1,0 +1,10 @@
+<map id="main.c" name="main.c">
+<area shape="rect" id="node1" title="Programme principal initial du niveau 1." alt="" coords="207,5,274,32"/>
+<area shape="rect" id="node2" href="$monde_8h_source.html" title=" " alt="" coords="265,155,344,181"/>
+<area shape="rect" id="node3" href="$sdl2-light_8h.html" title="en&#45;tête du module correspondant à une sur&#45;couche de SDL2 pour simplifier son utilisation pour le proj..." alt="" coords="164,229,258,256"/>
+<area shape="rect" id="node6" href="$textures_8h_source.html" title=" " alt="" coords="196,80,284,107"/>
+<area shape="rect" id="node5" title=" " alt="" coords="283,229,366,256"/>
+<area shape="rect" id="node4" title=" " alt="" coords="50,304,146,331"/>
+<area shape="rect" id="node7" href="$sdl2-ttf-light_8h_source.html" title=" " alt="" coords="8,155,121,181"/>
+<area shape="rect" id="node8" title=" " alt="" coords="22,229,139,256"/>
+</map>

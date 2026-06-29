@@ -1,0 +1,112 @@
+\hypertarget{main_8c}{}\doxysection{main.\+c File Reference}
+\label{main_8c}\index{main.c@{main.c}}
+
+
+Programme principal initial du niveau 1.  
+
+
+{\ttfamily \#include \char`\"{}monde.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}sdl2-\/light.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}textures.\+h\char`\"{}}\newline
+Include dependency graph for main.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{main_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{main_8c_a1eb77346b2c3ea4968cd58197a05fba0}\label{main_8c_a1eb77346b2c3ea4968cd58197a05fba0}} 
+void \mbox{\hyperlink{main_8c_a1eb77346b2c3ea4968cd58197a05fba0}{init\+\_\+ttf}} ()
+\begin{DoxyCompactList}\small\item\em La fonction initialise l\textquotesingle{}environnement T\+TF. \end{DoxyCompactList}\item 
+T\+T\+F\+\_\+\+Font $\ast$ \mbox{\hyperlink{main_8c_a94b926a8bdae7696004bf8fcebf320b1}{load\+\_\+font}} (const char $\ast$path, int font\+\_\+size)
+\begin{DoxyCompactList}\small\item\em La fonction charge une police. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8c_a4f4d3a28859bebc295b99cb7fc7ca3f7}{apply\+\_\+text}} (S\+D\+L\+\_\+\+Renderer $\ast$renderer, int x, int y, int w, int h, const char $\ast$text, T\+T\+F\+\_\+\+Font $\ast$font)
+\begin{DoxyCompactList}\small\item\em La fonction applique un texte dans une certaine police sur le renderer à une certaine position et avec une certaine dimension. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8c_af763a1894238fa2a7f3384461f8e8ded}{clean\+\_\+font}} (T\+T\+F\+\_\+\+Font $\ast$font)
+\begin{DoxyCompactList}\small\item\em La fonction nettoie une police en mémoire. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{main_8c_a700a0caa5b70a06d1064e576f9f3cf65}\label{main_8c_a700a0caa5b70a06d1064e576f9f3cf65}} 
+int {\bfseries main} (int argc, char $\ast$args\mbox{[}$\,$\mbox{]})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Programme principal initial du niveau 1. 
+
+\begin{DoxyAuthor}{Author}
+Mathieu Constant 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+18 mars 2021 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{main_8c_a4f4d3a28859bebc295b99cb7fc7ca3f7}\label{main_8c_a4f4d3a28859bebc295b99cb7fc7ca3f7}} 
+\index{main.c@{main.c}!apply\_text@{apply\_text}}
+\index{apply\_text@{apply\_text}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{apply\_text()}{apply\_text()}}
+{\footnotesize\ttfamily void apply\+\_\+text (\begin{DoxyParamCaption}\item[{S\+D\+L\+\_\+\+Renderer $\ast$}]{renderer,  }\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{w,  }\item[{int}]{h,  }\item[{const char $\ast$}]{text,  }\item[{T\+T\+F\+\_\+\+Font $\ast$}]{font }\end{DoxyParamCaption})}
+
+
+
+La fonction applique un texte dans une certaine police sur le renderer à une certaine position et avec une certaine dimension. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em renderer} & le renderer \\
+\hline
+{\em x} & abscisse du coin en haut à gauche du texte \\
+\hline
+{\em y} & son abscisse \\
+\hline
+{\em w} & la largeur du message \\
+\hline
+{\em h} & sa hauteur \\
+\hline
+{\em text} & le texte à afficher \\
+\hline
+{\em font} & la police \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{main_8c_af763a1894238fa2a7f3384461f8e8ded}\label{main_8c_af763a1894238fa2a7f3384461f8e8ded}} 
+\index{main.c@{main.c}!clean\_font@{clean\_font}}
+\index{clean\_font@{clean\_font}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{clean\_font()}{clean\_font()}}
+{\footnotesize\ttfamily void clean\+\_\+font (\begin{DoxyParamCaption}\item[{T\+T\+F\+\_\+\+Font $\ast$}]{font }\end{DoxyParamCaption})}
+
+
+
+La fonction nettoie une police en mémoire. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em font} & la police \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{main_8c_a94b926a8bdae7696004bf8fcebf320b1}\label{main_8c_a94b926a8bdae7696004bf8fcebf320b1}} 
+\index{main.c@{main.c}!load\_font@{load\_font}}
+\index{load\_font@{load\_font}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{load\_font()}{load\_font()}}
+{\footnotesize\ttfamily T\+T\+F\+\_\+\+Font$\ast$ load\+\_\+font (\begin{DoxyParamCaption}\item[{const char $\ast$}]{path,  }\item[{int}]{font\+\_\+size }\end{DoxyParamCaption})}
+
+
+
+La fonction charge une police. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em path} & le chemin du fichier correpondant à la police \\
+\hline
+{\em font\+\_\+size} & la taille de la police \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+la police chargée 
+\end{DoxyReturn}
